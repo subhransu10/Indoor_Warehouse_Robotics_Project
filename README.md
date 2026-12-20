@@ -92,57 +92,16 @@ As you can see in the screenshot above, Student 1 can use 01_CameraModule (if he
 In your case, since it is an individual project, you just have to work on one module and attach everything to it.
 
 
-**Objective:** To implement a robot moving in an indoor warehouse environment.
+**Objective:** To implement a robot moving in an indoor warehouse environment. Try to recreate a scenario where the robot starts from a point and does the assigned task and reaches the goal.
 
 **Tasks:**
 - Implement forward, backward, and rotational movement using WASD and collision avoidance.
 - Introduce additional obstacles and/or expand the existing environment.
-- Visualize sensor data on the UI.
-
-**Expected Result:** A controllable Husky robot capable of navigating the warehouse manually and autonomously while responding to obstacles.
-
-### Student 2 — Sensor (Camera and LiDAR) and Map Visualization
-
-**Objective:** Visualize sensor data and mapping information to improve environmental awareness.
-
-**Tasks:**
-- Display a point-cloud map (`/pcd_map`).
-- Display a voxel map (`/voxel_map_pcd`).
-- Implement controls to enable or disable each visualization.
-- Allow adjustment of visualization density or appearance.
-- Implement a scenario-based sensor visualization feature. For example, in low-light conditions, the interface should automatically prioritize LiDAR visualization over the camera feed. Students may propose an alternative relevant scenario.
-
-**Expected Result:** A Unity interface for visualizing sensor and map data, including an adaptive visualization feature.
-
-### Student 3 — Static and Moving Object Visualization
-
-**Objective:** Distinguish stationary and moving objects within the warehouse.
-
-**Tasks:**
-- Add stationary and moving objects (e.g., vehicles and pedestrians) to the environment. Note that they are already present in the template provided. So feel free to place them and multiply as per the task requirements.
-- Implement object-level visualization using different colors or markers.
-- Visualize static and moving point-cloud data when available.
-- Provide a toggle to show or hide static and dynamic elements.
-
-**Suggested Colors:**
-- **Green:** Static objects
-- **Red:** Moving objects
-
-**Expected Result:** A visualization system that clearly distinguishes static and moving objects.
-
-**Note:** Developing or training a moving-object segmentation model is not required. Simulated or predefined object classifications may be used.
-
-### Student 4 — Operator Interface
-
-**Objective:** Improve the robot operator's interaction with the simulation.
-
-**Tasks:**
-- Implement or extend camera adjustment controls using the provided sample UI canvas (`StudentUI_Canvas`).
-- Add interface elements for controlling visualization modes.
+- Visualize sensor data (LiDAR and camera is available with the husky) on the UI.
 - Improve the interface to simplify teleoperation and reduce operator workload.
-- Display useful robot or system status information.
 
-**Expected Result:** An intuitive and functional operator interface for monitoring and interacting with the Husky robot.
+**Additional Notes:**
+You can create your own scenario where you implement the functionalities of the sensors in an indoor setup scenario. Please note that the objects, actors and the other prefabs can be moved and edited as per the project requirements. Feel free to modify them. You also need to modify the interface and the visualization must only focus on the aspects that really is useful from a teleoperator's point of view.
 
 <img width="1212" height="937" alt="Screenshot 2026-10-16 104601" src="https://github.com/user-attachments/assets/e5bcc646-647f-4352-92c8-e8d2eb36f2a8" />
 
@@ -153,12 +112,10 @@ In your case, since it is an individual project, you just have to work on one mo
 - Keep all implementations modular and organized. **Name each module and its scripts clearly** to simplify evaluation.
 - Avoid unnecessary modifications to unrelated components.
 - Ensure that the implemented functionalities work correctly in Unity Play mode.
-- Students working with ROS topics may use provided sample or simulated data when a live ROS connection is unavailable.
-- Coordinate with other students to ensure compatibility between the modules.
 
 ## 5. Evaluation and Grading
 
-Each module will be graded out of **100 points**.
+The module will be graded out of **100 points**.
 
 | Criteria | Points |
 |---|---:|
