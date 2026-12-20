@@ -85,18 +85,19 @@ Locate the following objects and components:
 
 ## 3. Student Tasks
 
-The project is divided into four modules. Each student is responsible for implementing and testing their assigned module.So as you can see in the screenshot above, Student 1 can use 01_CameraModule (if he/she is working on the camera) and branch all the actors/prefabs in it and so on. This would allow for an easier integration of the modules and also would help the tutors to understand the modules and their functionalities.
+Please take a look at the tasks and subtasks to get a clear picture of the project. You are responsible for implementing and testing them. Please note that although the tasks are a mandatory part of the project, if you feel that some aspects need modification, feel free to make changes (and mention them in your final project).
 
-### Student 1 — Robot Control and Environment
+As you can see in the screenshot above, Student 1 can use 01_CameraModule (if he/she is working on the camera) and branch all the relevant actors/prefabs under it, and so on. This would allow for easier integration of the modules and would also help the tutors understand the modules and their functionalities.
 
-**Objective:** Enhance the warehouse environment and implement robot movement and navigation.
+In your case, since it is an individual project, you just have to work on one module and attach everything to it.
+
+
+**Objective:** To implement a robot moving in an indoor warehouse environment.
 
 **Tasks:**
-- Implement forward, backward, and rotational movement using WASD.
-- Ensure that the robot follows differential-drive kinematics.
-- Implement stopping when an obstacle or collision is detected.
+- Implement forward, backward, and rotational movement using WASD and collision avoidance.
 - Introduce additional obstacles and/or expand the existing environment.
-- Test robot movement in both manual and simple autonomous navigation modes (e.g., waypoint following).
+- Visualize sensor data on the UI.
 
 **Expected Result:** A controllable Husky robot capable of navigating the warehouse manually and autonomously while responding to obstacles.
 
